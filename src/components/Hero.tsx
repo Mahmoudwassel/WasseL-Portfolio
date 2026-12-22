@@ -36,7 +36,7 @@ export default function Hero(){
                     </Col>
                     <Col md={6}>
                         <motion.div className="hero-image" initial={{opacity:0 , x:40}} whileInView={{opacity:1,x:0}} transition={{duration:1 , delay:0.3 }}>
-                            <img src="/images/profile.png" />
+                            <img src={`${import.meta.env.BASE_URL}images/profile.png`} />
                         </motion.div>
                     </Col>
                 </Row>
