@@ -1,0 +1,45 @@
+#Skills{
+    margin-top: 30px;
+    padding:10px 0 ;
+    overflow: hidden;
+}
+.Skills-header{
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 30px;
+}
+.Skills-header p{
+    color:var(--primary-color);
+
+}
+.Skills-card{
+    background: var(--card-color);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 15px auto ;
+    cursor: pointer;
+    max-width: 400px;
+}
+.Skills-card:hover{
+    box-shadow: 0 0 22px rgba(247, 166, 166, 0.5);
+}
+.Skills-items{
+    color:var(--secondary-text);
+    padding-left: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.Skills-items p{
+    background: var(--secondary-text);
+    color: var(--bg-color);
+    border-radius: 10px;
+    padding: 5px 12px;
+    transition: 0.2s ease-in-out;
+}
+.Skills-items p:hover{
+    background: var(--primary-color);
+    color: white;
+    box-shadow: 0 0 10px rgba(239, 230, 230, 0.5);
+    transform: translateY(-3px);
+}

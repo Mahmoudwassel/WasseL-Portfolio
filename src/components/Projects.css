@@ -1,0 +1,74 @@
+#projects{
+    padding: 70px 40px 0;
+}
+.Projects-title{
+    width: fit-content;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color:var(--text-color);
+}
+.Projects-title h1{
+    font-size: 38px;
+}
+.Projects-title p{
+    color:var(--primary-color);
+    margin-bottom: 0;
+}
+.Project{
+    background-color: var(--card-color);
+    border-radius: 20px;
+    overflow:hidden ;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0 0 15px rgba(0,0,0 0.5);
+    transition: all 0.3s ease;
+}
+.Project:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 0 22px rgba(139, 92, 246, 0.2);
+}
+.Project h2{
+    width: fit-content;
+    margin: 2px auto;
+    color:var(--text-color);
+}
+.Project p,
+.Project span,
+.Project li {
+    color: var(--secondary-text);
+    line-height: 1.7;
+}
+.Project h3 {
+    color: var(--primary-color);
+    font-size: 18px;
+}
+.Project ul {
+    padding-left: 20px;
+}
+.project-buttons{
+    display: flex;
+    gap: 14px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+.project-buttons a{
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: var(--primary-color);
+    color: white;
+    font-weight: 600;
+    transition: all 0.3 ease;
+}
+.project-buttons a:hover{
+    transform: translateY(-3px);
+    opacity: 0.5;
+}
+.project-buttons a:last-child{
+    background: transparent;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+}

@@ -1,0 +1,27 @@
+:root{
+    --bg-color: #ffffff;
+    --text-color:#1e293b;
+    --card-color:#f1f5f9;
+    --primary-color: #8b5cf6;
+    --secondary-text: hsl(215, 16%, 47%);
+    --toggler-filter: none;
+}
+[data-theme="dark"]{
+    --bg-color:#0b1120;
+    --text-color:#e2e8f0;
+    --card-color:#151f32;
+    --primary-color: #a78bfa;
+    --secondary-text: #94a3b8;
+    --toggler-filter: invert(1);
+}
+body {
+    margin: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    transition: background-color 1.3s, color 0.3s;
+}
+html,body{
+        overflow-x: hidden;
+
+}
