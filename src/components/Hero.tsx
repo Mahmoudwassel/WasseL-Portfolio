@@ -29,8 +29,8 @@ export default function Hero(){
                             <h2>Front-End Developer</h2>
                             <p>I build modern and responsive web applications using React and TypeScript.</p>
                             <div className="hero-buttons">
-                                <button>View Projects</button>
-                                <button>Contact Me</button>
+                                <button onClick={()=>document.getElementById("contact")?.scrollIntoView({behavior:"smooth"})}>View Projects</button>
+                                <button onClick={()=> document.getElementById("projects")?.scrollIntoView({behavior:"smooth"})}>Contact Me</button>
                             </div>
                         </motion.div>
                     </Col>
